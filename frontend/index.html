@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal de Horas Extras | Acceso</title>
+  <meta name="theme-color" content="#234d78">
+  <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body data-page="login">
+  <main class="login-shell">
+    <section class="login-card" aria-label="Acceso corporativo">
+      <div class="login-brand">
+        <div class="brand-top">
+          <div class="kicker">Planta de Arroz</div>
+          <div>
+            <h1 class="brand-title">Portal de Horas Extras</h1>
+            <p class="brand-copy">Ingreso para consultar y capturar el registro quincenal desde cualquier equipo autorizado.</p>
+          </div>
+          <div class="badges" aria-hidden="true">
+            <span class="badge">Sesión local</span>
+            <span class="badge">Estado en GitHub</span>
+            <span class="badge">Compatible móvil</span>
+          </div>
+        </div>
+        <div class="brand-foot">
+          <span>Este acceso abre la plataforma oficial de control.</span>
+          <span>Los cambios se guardan en este navegador y se reflejan cuando publicas una nueva versión en GitHub.</span>
+        </div>
+      </div>
+
+      <div class="login-panel">
+        <div class="panel-head">
+          <h2>Iniciar sesión</h2>
+          <p>Usa tu usuario para entrar al sistema.</p>
+        </div>
+
+        <form id="loginForm" class="login-form">
+          <label>
+            Usuario corporativo
+            <input id="loginUser" type="text" autocomplete="username" placeholder="usuario.corporativo" required>
+          </label>
+          <label>
+            Contraseña
+            <input id="loginPass" type="password" autocomplete="current-password" placeholder="••••••••" required>
+          </label>
+          <button class="btn" type="submit">Acceder al portal</button>
+          <p class="hint">Si configuraste Render, la sesión se valida en el backend; si no, funciona en modo local con el estado publicado en GitHub Pages.</p>
+        </form>
+
+        <div class="login-footer">
+          Para actualizar los datos en modo local, sube cambios a <strong>data/state.json</strong>. Con Render configurado, los cambios se guardan en el servidor.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/runtime-config.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

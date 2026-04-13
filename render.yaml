@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: horas-extras
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python silver.py --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: HXE_ADMIN_PASSWORD
+        sync: false
+      - key: HXE_AUTH_SECRET
+        generateValue: true
+      - key: HXE_ALLOWED_ORIGIN
+        value: https://TU-USUARIO.github.io
+      - key: HXE_DATA_DIR
+        value: /opt/data
+    disk:
+      name: horas-extras-data
+      mountPath: /opt/data
+      sizeGB: 1
